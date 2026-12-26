@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "city": "北站服务社",
+  "name": "站内设备巡查",
+  "key": "studio",
+  "version": "B1",
+  "epoch": "2027-04-01",
+  "timezone": "Asia/Shanghai",
+  "start": 510,
+  "end": 1080,
+  "workdays": [
+    "2027-04-01"
+  ],
+  "hours": [
+    "08:30—18:00"
+  ],
+  "default_delay": 3,
+  "latency": {
+    "短信": 1,
+    "公文": 3
+  },
+  "links": [],
+  "rule": "档案按授权查阅。",
+  "audit": null,
+  "channels": {},
+  "calendar": [],
+  "initial_people": [
+    "boss",
+    "worker"
+  ],
+  "water": [],
+  "districts": [],
+  "findings": {},
+  "places": {
+    "HQ": {
+      "name": "总社",
+      "x": 200,
+      "y": 200
+    },
+    "H": {
+      "name": "维修间",
+      "x": 500,
+      "y": 300
+    }
+  },
+  "roads": [
+    [
+      "HQ",
+      "H",
+      10
+    ]
+  ],
+  "people": {
+    "boss": {
+      "name": "王梧",
+      "post": "社长",
+      "unit": "U",
+      "contacts": [
+        "worker"
+      ],
+      "brief": "接收工作记录。",
+      "seal": true,
+      "site": null
+    },
+    "worker": {
+      "name": "李琛",
+      "unit": "V",
+      "post": "维修员",
+      "contacts": [
+        "boss"
+      ],
+      "brief": "安排设备巡查。",
+      "seal": false,
+      "site": null
+    }
+  },
+  "documents": {
+    "manual": {
+      "title": "操作簿",
+      "owner": "V",
+      "text": "巡查后留记录。",
+      "version": "1",
+      "mode": "电子",
+      "given": [
+        "worker"
+      ],
+      "access": [
+        "worker"
+      ],
+      "permitted": [
+        "worker"
+      ]
+    }
+  },
+  "resources": {
+    "R": {
+      "name": "巡查车",
+      "owner": "V",
+      "kind": "巡查",
+      "operators": [
+        "worker"
+      ],
+      "base": "H",
+      "sites": [
+        "HQ"
+      ],
+      "slots": [
+        [
+          510,
+          970
+        ]
+      ],
+      "duration": 30,
+      "lag": 10,
+      "assets": [
+        "车01"
+      ]
+    }
+  },
+  "events": [
+    {
+      "id": "request",
+      "at": 510,
+      "kind": "上级交办",
+      "origin": "U",
+      "contact": "boss",
+      "to": [
+        "worker"
+      ],
+      "title": "巡查通知",
+      "text": "今天请巡查总社。",
+      "due": 1000
+    }
+  ]
+}

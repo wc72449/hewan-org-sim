@@ -1,0 +1,9 @@
+{"seq": 1, "op": "op1", "minute": 0, "kind": "appoint", "data": {"person": "lin", "previous": null}, "chain": "94d8473ef05954f7330ce5cfe4a4b1060bd589c848752446e97ab44897bb7a44"}
+{"seq": 2, "op": "op2", "minute": 1, "kind": "personal_grant", "data": {"person": "lin", "power": "查阅专题底稿"}, "chain": "ce7612188c1a2a7da7b7060b36a3d5423d649dbe782ea0a0ab38d57a65e712db"}
+{"seq": 3, "op": "op3", "minute": 5, "kind": "send", "data": {"body": "河湾东侧还有一处季节性取水点，位置待核。", "id": "a", "sender": "chen", "subject": "现场便笺", "to": "lin"}, "chain": "f34e9e69e4377bae344d4fbc3b6bb6703208ab2852b7cdf16ca29c26693c7709"}
+{"seq": 4, "op": "op4", "minute": 6, "kind": "deliver", "data": {"id": "a"}, "chain": "ee972a4411a2796292b35eef4d757814182cc9ddfe46cf8055c34c6b4e7df70f"}
+{"seq": 5, "op": "op5", "minute": 8, "kind": "open", "data": {"id": "a", "person": "lin"}, "chain": "e1eb2202c5459430ffd4f8235cea066bd22de81cf3d3bfdfaf4c083bfdf3634f"}
+{"seq": 6, "op": "op6", "minute": 12, "kind": "send", "data": {"body": "周四下午有一组人员可外出，尚未确认预约。", "id": "b", "sender": "chen", "subject": "中心值班函", "to": "post"}, "chain": "38d16c486b5561717b33bff080deb81fb041cdcc1c765224a7218f078d967c8e"}
+{"seq": 7, "op": "op7", "minute": 15, "kind": "appoint", "data": {"person": "zhou", "previous": "lin"}, "chain": "cafdcae783b2775c33a314c32943d5888a7d7e79caae77592ed2f08fe39ba522"}
+{"seq": 8, "op": "op8", "minute": 17, "kind": "deliver", "data": {"id": "b"}, "chain": "78d6a93e9d0c06dcf331b2304637b49d82fcdd711d0e1f9c4618740db4e43d1f"}
+{"seq": 9, "op": "op9", "minute": 22, "kind": "open", "data": {"id": "b", "person": "zhou"}, "chain": "5b1c8c70e2ace0b7ad394cffcef46b5ea536783b89948ab49fd97ddbb1c6d3df"}

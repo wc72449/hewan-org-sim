@@ -1,0 +1,16 @@
+{
+  "U": {
+    "name": "北站服务社",
+    "kind": "服务社",
+    "parent": null,
+    "duty": "委托服务",
+    "base": "HQ"
+  },
+  "V": {
+    "name": "设备组",
+    "kind": "小组",
+    "parent": "U",
+    "duty": "维护",
+    "base": "H"
+  }
+}
