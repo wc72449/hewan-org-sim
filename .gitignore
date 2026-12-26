@@ -1,0 +1,20 @@
+# Local runs, independent role inputs, private archives
+sessions/
+runs/
+agents/
+*.input.json
+*.reply.json
+*.model.*.json
+*.sqlite*
+*.db
+*.db-*
+*.log
+.env
+.env.*
+*.key
+*.pem
+*.zip
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
